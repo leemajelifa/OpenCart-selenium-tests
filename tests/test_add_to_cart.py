@@ -14,7 +14,7 @@ def test_add_to_cart():
         wait=WebDriverWait(driver,10)
         # click on the account dropdown
         wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, "a[title='My Account']"))).click()
-        # click on login option
+        # click on login option 
         wait.until(EC.element_to_be_clickable((By.LINK_TEXT, "Login"))).click()
         # input the mail
         wait.until(EC.presence_of_element_located((By.ID, "input-email"))).send_keys("ljelifa@gmail.com")
