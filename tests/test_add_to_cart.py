@@ -18,6 +18,7 @@ def test_add_to_cart(driver):
     search_page=Search_Page(driver)
     search_page.search_product(config.product)
     search_page.click_search_button()
+    add_to_cart.click_product()
     add_to_cart.click_add_to_cart()
     wait=WebDriverWait(driver,10)
     success_msg=wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, "div.alert-success")))

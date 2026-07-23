@@ -8,7 +8,7 @@ class Search_Page:
         self.wait=WebDriverWait(driver,10)
     
     def search_product(self, product):
-        self.wait.until(EC.presence_of_element_located((By.NAME, "search"))).send_keys(product)
+        self.wait.until(EC.visibility_of_element_located((By.NAME, "search"))).send_keys(product)
 
     def click_search_button(self):
         # find a button that HAS the class btn-default and button.btn-default is unique enough on that page
