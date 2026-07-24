@@ -1,11 +1,16 @@
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
+import random
+
 
 class Register_Page:
     def __init__(self,driver):
         self.driver=driver
         self.wait=WebDriverWait(driver, 10)
+    
+    def random_email(self):
+        return "test"+ str(random.randint(1000,9999))+"@gmail.com"
 
     def navigate_to_register(self):
         self.wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, "a[title='My Account']"))).click()

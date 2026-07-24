@@ -14,7 +14,7 @@ def test_register(driver):
     register_page.navigate_to_register()
     register_page.enter_firstName(config.firstName)
     register_page.enter_lastName(config.lastName)
-    register_page.enter_email(config.e_mail)
+    register_page.enter_email(register_page.random_email())
     register_page.enter_telephone(config.telephone)
     register_page.enter_password(config.reg_password)
     register_page.confirm_password(config.confirm_password)
